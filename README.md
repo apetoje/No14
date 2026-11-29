@@ -19,8 +19,10 @@ Classification of the programs
 Run times are for one core of an ordinary desktop processor.
 
 ======================================================================================================================
+
 A. COMPUTER-ASSISTED PROOFS (Appendix A: Corollaries 3.19, 3.20, Proposition 11.11, Theorem 11.12(b),(c),
    Theorem 12.2, and the finite part of Corollary 12.8)
+   
 ======================================================================================================================
 
 Helper modules
