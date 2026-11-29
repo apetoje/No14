@@ -128,8 +128,11 @@ Theorem 12.2 and Corollary 12.8 (central coefficients, line function, pairing at
                                 python3 line_int.py central_int_1200.txt 1184 420 512 pairing
 
 ======================================================================================================================
+
 B. SCALAR CONSTANTS STATED IN THE TEXT
+
 ======================================================================================================================
+
   constants.py           [rigorous, 50-digit intervals] eta, rho_{2,3}, theta*_{2,3} (Theorem 4.1); rho_{3,4},
                          rho_{4,5} (Section 13); sigma_c, (1/2) ln 3 (Section 5); theta_M (Proposition 5.5);
                          sigma_c/((1/2)ln 3) = 0.9761542642 (Remark 5.8); log_2 3 - 1 - 1/sqrt 3 and
@@ -140,8 +143,11 @@ B. SCALAR CONSTANTS STATED IN THE TEXT
                          Usage: python3 constants.py
 
 ======================================================================================================================
+
 C. NUMERICAL OBSERVATIONS AND TABLES (floating point unless marked)
+
 ======================================================================================================================
+
 Helper modules
   syracuse_law.py        exact law of X_n mod 3^n (a <= 70)
   psi_tables.py          tables phi_n(2^k) on all units for n <= 15 (seed at level 15 of the window programs)
@@ -224,8 +230,11 @@ Section 13 (computation and conjectures)
   central_values.py      caption of Table 8 with the level-15 seed.  Usage: python3 central_values.py 300 -3000
 
 ======================================================================================================================
+
 D. DATA FILES
+
 ======================================================================================================================
+ 
   H4_params.json, H4_nodes.npy, H5_params.json, H5_nodes.npy   supersolutions H_1, H_2 (Proposition 11.11)
   central_int_1200.txt   output of central_int.py (integer enclosures of phi_m(1), m <= 1200, P = 1184)
   cert5_int_H.npy        integer certificate array of Corollary 3.20 (entries in units 2^-30)
